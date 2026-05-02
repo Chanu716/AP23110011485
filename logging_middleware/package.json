@@ -1,0 +1,6 @@
+{
+  "name": "logging_middleware",
+  "version": "1.0.0",
+  "main": "logger.js",
+  "types": "logger.ts"
+}
